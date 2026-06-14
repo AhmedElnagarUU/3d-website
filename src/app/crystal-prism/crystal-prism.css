@@ -1,0 +1,273 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Jost:wght@300;400;500&display=swap");
+
+.prism-root {
+  --prism-bg: #f8f6f2;
+  --prism-surface: #ffffff;
+  --prism-text: #1a1a2e;
+  --prism-muted: #6b6b80;
+  --prism-accent: #6366f1;
+  --prism-rose: #ec4899;
+  --prism-teal: #14b8a6;
+  --prism-gold: #d4a574;
+  --prism-font-display: "Cormorant Garamond", serif;
+  --prism-font-body: "Jost", sans-serif;
+
+  min-height: 100dvh;
+  background: var(--prism-bg);
+  color: var(--prism-text);
+  font-family: var(--prism-font-body);
+  overflow-x: hidden;
+}
+
+.prism-canvas-wrap {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+.prism-overlay {
+  position: relative;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.prism-overlay * {
+  pointer-events: auto;
+}
+
+.prism-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.75rem 3rem;
+}
+
+.prism-logo {
+  font-family: var(--prism-font-display);
+  font-size: 1.5rem;
+  font-weight: 300;
+  font-style: italic;
+  letter-spacing: 0.05em;
+  color: var(--prism-text);
+}
+
+.prism-nav-links {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.prism-nav-links a {
+  color: var(--prism-muted);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.prism-nav-links a:hover {
+  color: var(--prism-accent);
+}
+
+.prism-hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: calc(100dvh - 6rem);
+  padding: 0 3rem 4rem;
+  max-width: 36rem;
+  margin-left: auto;
+  text-align: right;
+}
+
+.prism-eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--prism-teal);
+  margin-bottom: 1.25rem;
+  animation: prism-reveal 1.2s ease both;
+}
+
+.prism-title {
+  font-family: var(--prism-font-display);
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  font-weight: 300;
+  line-height: 1.1;
+  margin: 0 0 1.5rem;
+  animation: prism-reveal 1.2s 0.1s ease both;
+}
+
+.prism-title em {
+  font-style: italic;
+  background: linear-gradient(
+    135deg,
+    var(--prism-accent),
+    var(--prism-rose),
+    var(--prism-gold)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.prism-subtitle {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--prism-muted);
+  font-weight: 300;
+  margin: 0 0 2.5rem;
+  animation: prism-reveal 1.2s 0.25s ease both;
+}
+
+.prism-cta-row {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+  animation: prism-reveal 1.2s 0.4s ease both;
+}
+
+.prism-btn-primary {
+  padding: 1rem 2.25rem;
+  border: none;
+  border-radius: 2px;
+  font-family: var(--prism-font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: #fff;
+  background: var(--prism-text);
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.prism-btn-primary:hover {
+  background: var(--prism-accent);
+  transform: translateY(-1px);
+}
+
+.prism-btn-outline {
+  padding: 1rem 2.25rem;
+  border-radius: 2px;
+  font-family: var(--prism-font-body);
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: var(--prism-text);
+  background: transparent;
+  border: 1px solid rgba(26, 26, 46, 0.2);
+  transition: border-color 0.3s ease;
+}
+
+.prism-btn-outline:hover {
+  border-color: var(--prism-accent);
+}
+
+.prism-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 3rem 3rem 6rem;
+  max-width: 56rem;
+  margin-left: auto;
+}
+
+.prism-feature {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 2px;
+}
+
+.prism-feature-icon {
+  font-family: var(--prism-font-display);
+  font-size: 1.75rem;
+  font-style: italic;
+  margin-bottom: 0.75rem;
+  background: linear-gradient(135deg, var(--prism-accent), var(--prism-rose));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.prism-feature-title {
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.prism-feature-desc {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--prism-muted);
+  font-weight: 300;
+}
+
+.prism-badge {
+  position: fixed;
+  bottom: 2rem;
+  right: 3rem;
+  z-index: 20;
+  padding: 0.6rem 1.2rem;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 2px;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--prism-muted);
+}
+
+@keyframes prism-reveal {
+  from {
+    opacity: 0;
+    transform: translateX(2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .prism-nav {
+    padding: 1.25rem 1.5rem;
+  }
+
+  .prism-nav-links {
+    display: none;
+  }
+
+  .prism-hero {
+    margin-left: 0;
+    text-align: left;
+    padding: 0 1.5rem 3rem;
+  }
+
+  .prism-cta-row {
+    justify-content: flex-start;
+  }
+
+  .prism-features {
+    grid-template-columns: 1fr;
+    padding: 2rem 1.5rem 4rem;
+    margin-left: 0;
+  }
+
+  .prism-badge {
+    right: 1.5rem;
+    bottom: 1.5rem;
+  }
+}
