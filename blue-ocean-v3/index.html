@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TEAM Blue Ocean — V3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="particle-canvas"></canvas>
+
+  <div class="parallax-scene" id="parallax-scene">
+    <!-- Parallax depth layers -->
+    <div class="parallax-layer" data-speed="0.1">
+      <div class="depth-glow depth-glow-1"></div>
+    </div>
+    <div class="parallax-layer" data-speed="0.25">
+      <div class="depth-glow depth-glow-2"></div>
+    </div>
+    <div class="parallax-layer" data-speed="0.4">
+      <div class="kelp kelp-1"></div>
+      <div class="kelp kelp-2"></div>
+    </div>
+
+    <!-- Hero -->
+    <section class="scene-section hero" id="hero">
+      <header class="top-bar">
+        <span>First edition</span>
+        <span>2025</span>
+      </header>
+      <div class="hero-center">
+        <h1 class="title-3d" data-text="TEAM Blue Ocean.">TEAM Blue Ocean.</h1>
+        <p class="subtitle">HAKIM</p>
+        <p class="micro">All rights reserved</p>
+      </div>
+      <div class="jelly-3d">
+        <div class="jelly-dome"></div>
+        <div class="jelly-glow"></div>
+      </div>
+      <div class="scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="scene-section stats-section" id="stats">
+      <div class="magnetic-card" data-magnetic>
+        <div class="card-glass">
+          <div class="card-particles"></div>
+          <div class="stats-row">
+            <div class="stat-block" data-animate>
+              <div class="stat-icon">01</div>
+              <p>250 mensajes semanales</p>
+            </div>
+            <div class="stat-block" data-animate>
+              <div class="stat-icon">02</div>
+              <p>Cumplir con todas las actividades</p>
+            </div>
+            <div class="stat-block" data-animate>
+              <div class="stat-icon">03</div>
+              <p>No tomar todo personal</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="scene-section about-section" id="about">
+      <div class="about-split">
+        <div class="about-deco" data-animate>
+          <div class="rock-formation"></div>
+          <svg class="star" viewBox="0 0 200 200"><polygon points="100,10 122,75 190,75 135,115 155,180 100,145 45,180 65,115 10,75 78,75" fill="rgba(255,90,50,0.45)"/></svg>
+        </div>
+        <div class="about-copy" data-animate>
+          <h2>A SPACE.<br /><span class="thin">Unique and original</span></h2>
+          <p>Descend into a world of layered depth and bioluminescent wonder. Where parallax currents carry you through an ocean of interactive experiences.</p>
+          <button class="cta-btn" data-magnetic>Watch Project</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="scene-section gallery-section" id="gallery">
+      <div class="tilt-gallery">
+        <div class="tilt-card" data-tilt data-animate>
+          <div class="tilt-inner" style="--img: url('https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&q=80')">
+            <div class="tilt-overlay"></div>
+            <h3>Sharks</h3>
+            <span class="tilt-num">01</span>
+          </div>
+        </div>
+        <div class="tilt-card" data-tilt data-animate>
+          <div class="tilt-inner" style="--img: url('https://images.unsplash.com/photo-1524704654690-b56c05c78a00?w=600&q=80')">
+            <div class="tilt-overlay"></div>
+            <h3>Fish</h3>
+            <span class="tilt-num">02</span>
+          </div>
+        </div>
+        <div class="tilt-card" data-tilt data-animate>
+          <div class="tilt-inner" style="--img: url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&q=80')">
+            <div class="tilt-overlay"></div>
+            <h3>Whales</h3>
+            <span class="tilt-num">03</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="scene-section team-section" id="team">
+      <div class="orbit-team">
+        <div class="orbit-member" data-animate>
+          <div class="orbit-avatar" style="--grad: linear-gradient(135deg, #0ea5e9, #6366f1)">
+            <span>AS</span>
+            <div class="orbit-ring"></div>
+          </div>
+          <h4>Astaroth Schröder</h4>
+          <p>Co-Founder</p>
+        </div>
+        <div class="orbit-member" data-animate>
+          <div class="orbit-avatar" style="--grad: linear-gradient(135deg, #06b6d4, #3b82f6)">
+            <span>KH</span>
+            <div class="orbit-ring"></div>
+          </div>
+          <h4>Koda Hakim</h4>
+          <p>Founder</p>
+        </div>
+        <div class="orbit-member" data-animate>
+          <div class="orbit-avatar" style="--grad: linear-gradient(135deg, #8b5cf6, #ec4899)">
+            <span>CD</span>
+            <div class="orbit-ring"></div>
+          </div>
+          <h4>Chloe D'Iovannu</h4>
+          <p>Co-Founder</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="scene-section footer-section" id="join">
+      <div class="coral-parallax" data-speed="0.6">
+        <div class="coral-blob blob-1"></div>
+        <div class="coral-blob blob-2"></div>
+        <div class="coral-blob blob-3"></div>
+      </div>
+      <div class="footer-wrap" data-animate>
+        <h2 class="title-3d footer-title" data-text="DON'T MISS IT Join us">DON'T MISS IT<br />Join us</h2>
+        <p>Don't miss our first release, what are you waiting for, join us</p>
+        <div class="dots"><span class="lit"></span><span></span><span></span></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
